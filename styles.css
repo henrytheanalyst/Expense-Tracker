@@ -1,0 +1,64 @@
+*{
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            text-decoration: none;
+            box-sizing: border-box;
+            font-family: Arial,  sans-serif;
+        }
+        body{
+            min-height: 100vh;
+            background: #899499;
+        }
+        .container{
+            background: #f4f4f4;
+            padding: 1rem;
+            max-width: 900px;
+            width: 90%;
+            border-radius: 0.5rem;
+            margin: 50px auto;
+        }
+        .container h1{
+            text-align: center;
+            margin-bottom: 1rem;
+        }
+        form input,form select,form button,#filterByCategory {
+            padding: 1rem;
+            border: 1px solid #ccc;
+
+        }
+        form button{
+            background:#44A194 ;
+            color: white;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        form button:hover{
+            background:#088395 ;
+        }
+        .tableRecords{
+            background: #1A3263;
+            color: white;
+            margin-top: 1.2rem;
+        }
+        table{
+            width: 100%;
+            border-collapse: collapse;
+           
+        }
+        table th,table td{
+            padding: 1rem;
+            border: 1px solid white;
+            text-align: left;
+        }
+        table td{
+            color:#F63049;
+            font-weight: 800;
+        }
+        h2{
+            text-align: right;
+           margin: 10px 0px 10px 0px;
+        }
+        #filter{
+            margin-top: 1rem;
+        }

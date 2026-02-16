@@ -1,0 +1,55 @@
+<!--Ive tried recreating it own my own,,ive not yet finished,,i still remain with the total part but first kindly see if am in the right track-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Expense Tracker</h1>
+    
+        <form action="" id="myForm">
+            <input type="text" name="" id="expense-name" required placeholder="Expense Name">
+            <input type="number" name="" id="expense-amount" required placeholder="Amount">
+            <select name="" id="category">
+                <option value="" disabled selected>Select Category</option>
+                <option value="Food">Food</option>
+                <option value="Entertainment">Entertainment</option>
+                <option value="Savings">Savings</option>
+                <option value="Others">Others</option>
+            </select>
+            <input type="date" name="" id="expense-date" required>
+            <button type="submit">Add Expense</button>
+        </form>
+        <div class="tableRecords">
+            <table>
+                <thead>
+                    <th>Name</th>
+                    <th>Amount</th>
+                    <th>Category</th>
+                    <th>Date</th>
+                    <th>Action</th>
+                </thead>
+                <tbody id="expenseRecords"></tbody>
+            </table>
+        </div>
+        <h2>Total:Ke <span id="totalSection"></span></h2>
+        <div id="filter">
+            <label for="filterByCategory">Filter By Category</label>
+            <select name="" id="filterByCategory">
+                <option value="All">All</option>
+                <option value="Food">Food</option>
+                <option value="Entertainment">Entertainment</option>
+                <option value="Savings">Savings</option>
+                <option value="Others">Others</option>
+            </select>
+        </div>
+    </div>
+    
+
+    <script src=""></script>
+</body>
+</html>
